@@ -41,7 +41,8 @@
             - Restore items.
             - Permanently remove them.
 
-(2) How to run...?
+(2) How to run
+
     - composer install
     - import the database file
     - php artisan key:generate
@@ -52,8 +53,8 @@
 
 (3)Developer
 
-*- Name: kheder alkhateeb -*
-*- Email: khederghassanalkhateeb@gmail.com -*
-*- Language: PHP 8,Laravel, MySQL -*
-*- Version: 1.0 -*
+    *- Name: kheder alkhateeb -*
+    *- Email: khederghassanalkhateeb@gmail.com -*
+    *- Language: PHP 8,Laravel, MySQL -*
+    *- Version: 1.0 -*
 
